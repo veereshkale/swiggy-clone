@@ -205,7 +205,41 @@
       margin-top: -9.5%;
     }
    </style>
- 
+   <style>
+    @media (max-width: 700px) {
+      body {
+        margin: 0;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .row, .row2, .row3, .row4, .row5, .row6 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+      }
+
+      .column, .column2, .column3, .column4, .column5, .column6 {
+        float: none;
+        width: auto;
+        min-width: 0;
+      }
+
+      figure {
+        width: 100%;
+        margin: 0;
+      }
+
+      figcaption, p {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+    }
+   </style>
 </head>
 <body>
     <main>
